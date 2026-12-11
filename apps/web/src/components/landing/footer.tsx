@@ -1,0 +1,44 @@
+import { brand, contact, workingHours } from "@/content/site";
+import { CallLink, ZaloLink } from "@/components/contact";
+import { Logo } from "@/components/logo";
+
+export function FinalCta() {
+  return (
+    <section className="mx-auto max-w-6xl px-5 py-16 text-center md:py-24">
+      <h2 className="reveal text-3xl font-bold tracking-tight">Máy bạn đang có vấn đề gì?</h2>
+      <p className="reveal mx-auto mt-4 max-w-xl text-slate-600">
+        Nhắn Zalo để được khám máy miễn phí. Bạn nhận báo cáo trước, quyết định sau.
+      </p>
+      <div className="reveal mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <ZaloLink>Khám máy miễn phí qua Zalo</ZaloLink>
+        <CallLink />
+      </div>
+    </section>
+  );
+}
+
+export function Footer() {
+  return (
+    <footer className="border-t border-slate-200 bg-slate-900 text-slate-300">
+      {/* Chừa chỗ bên phải (desktop) và bên dưới (điện thoại) cho nút liên hệ nổi. */}
+      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 pt-10 pb-28 text-sm md:flex-row md:justify-between md:pr-24 md:pb-10">
+        <div>
+          <Logo variant="dark" className="h-8 w-auto" />
+          <p className="mt-3">{brand.tagline}</p>
+        </div>
+        <div className="md:text-right">
+          <p>
+            Điện thoại / Zalo:{" "}
+            <a href={contact.phoneHref} className="font-semibold text-white hover:underline">
+              {contact.phoneDisplay}
+            </a>
+          </p>
+          <p className="mt-1">
+            Giờ làm việc {workingHours.regular} · {workingHours.outside.toLowerCase()}
+          </p>
+          <p className="mt-1">Làm từ xa toàn quốc · Tận nơi tại TPHCM</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
