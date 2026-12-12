@@ -1,11 +1,25 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/json-ld";
+import { siteUrl } from "@/content/site";
 
 type Crumb = { href: string; label: string };
 
 // Phần đầu của các trang con: đường dẫn (breadcrumb), tiêu đề, đoạn giới thiệu.
 export function PageIntro({ crumbs, title, lead }: { crumbs: Crumb[]; title: string; lead: string }) {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [{ href: "/", label: "Trang chủ" }, ...crumbs].map((crumb, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: crumb.label,
+      item: `${siteUrl}${crumb.href === "/" ? "" : crumb.href}`,
+    })),
+  };
+
   return (
     <section className="border-b border-slate-200 bg-slate-50">
+      <JsonLd data={breadcrumb} />
       <div className="mx-auto max-w-6xl px-5 py-12 md:py-16">
         <nav aria-label="Đường dẫn" className="text-sm text-slate-500">
           <ol className="flex flex-wrap gap-x-2">

@@ -98,6 +98,10 @@ export default function PolicyPage() {
             <li>Không đăng báo cáo của khách lên mạng. Báo cáo mẫu trên trang là của máy chính người làm.</li>
           </ul>
           <p>
+            Website đếm lượt xem trang bằng Vercel Web Analytics: ẩn danh, không dùng cookie, không gắn với địa chỉ IP
+            hay cá nhân nào, chỉ dùng để biết trang nào được xem nhiều.
+          </p>
+          <p>
             Bạn có quyền hỏi {brand.name} đang lưu thông tin gì của bạn và yêu cầu xoá bất cứ lúc nào, qua Zalo hoặc
             điện thoại.
           </p>

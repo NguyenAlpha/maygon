@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import { FloatingContact } from "@/components/contact";
@@ -15,11 +16,12 @@ const beVietnamPro = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${brand.name} — ${brand.tagline}`,
+    // Từ khoá người ta gõ trước, tên thương hiệu sau: thương hiệu mới chưa ai tìm theo tên.
+    default: `Dọn máy tính, sửa lỗi Windows từ xa — ${brand.name}`,
     template: `%s | ${brand.name}`,
   },
   description:
-    "Khám riêng từng máy Windows, chỉ rõ từng vấn đề, dọn tận gốc những gì app tối ưu bỏ sót và gửi báo cáo trước – sau. Làm từ xa, khám máy miễn phí.",
+    "Khám máy tính Windows miễn phí, dọn tận gốc, sửa lỗi phần mềm, cài đặt từ xa qua UltraViewer. Báo cáo trước – sau cho từng máy, xong việc mới thanh toán. Làm tận nơi tại TPHCM.",
   openGraph: {
     siteName: brand.name,
     locale: "vi_VN",
@@ -38,6 +40,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <Footer />
         <FloatingContact />
+        {/* Đếm lượt xem trang ẩn danh, không cookie. Chỉ chạy khi deploy trên Vercel và đã bật Web Analytics. */}
+        <Analytics />
       </body>
     </html>
   );
