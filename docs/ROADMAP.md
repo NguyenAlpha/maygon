@@ -17,8 +17,13 @@
 - [x] Trang `/huong-dan-ket-noi` (UltraViewer), `/chinh-sach` (dịch vụ, bảo hành, dữ liệu cá nhân), `/bao-cao-mau`
 - [x] `sitemap.xml`, `robots.txt`, tên miền chính thức `maygon.vn` (`siteUrl` trong `site.ts`)
 - [ ] Thêm ảnh chụp màn hình UltraViewer vào trang hướng dẫn kết nối
-- [ ] Ảnh chia sẻ (Open Graph)
+- [x] Ảnh chia sẻ (Open Graph) tạo bằng code: ảnh chung + ảnh riêng cho từng trang vấn đề (font Be Vietnam Pro TTF trong `apps/web/src/assets/fonts`, giấy phép OFL)
+- [x] SEO: tiêu đề trang chủ có từ khoá, canonical trang chủ, JSON-LD dịch vụ (`ProfessionalService`) và breadcrumb
+- [x] Bỏ cam kết "thời gian khởi động" (báo cáo không đo); giờ làm việc ghi rõ cả thứ Bảy, Chủ nhật
+- [x] Vercel Web Analytics (gói miễn phí): đếm lượt xem trang ẩn danh, không cookie. Cần bật Web Analytics trong dashboard Vercel sau khi deploy
+- Đếm lượt bấm Zalo / Gọi: chưa làm (gói miễn phí không hỗ trợ). Giai đoạn đầu hỏi khách "biết Máy Gọn từ đâu" qua Zalo
 - [ ] Deploy
+- [ ] Sau deploy: Google Search Console (gửi sitemap), Google Business Profile (doanh nghiệp không có cửa hàng, khu vực phục vụ TPHCM)
 
 ## Sau MVP (chưa chốt)
 

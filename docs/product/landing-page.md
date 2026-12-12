@@ -88,7 +88,7 @@ Dịch vụ phụ cho khách cần làm một việc cụ thể. Đặt sau bả
 
 "Xong mới trả tiền" và bảo hành 7 ngày là tiêu chuẩn của thị trường, nên Máy Gọn làm ít nhất bằng mức đó và thêm phần cam kết có chỉ số đo được:
 
-1. **Khám miễn phí, báo giá trước.** Báo cáo khám ghi rõ vấn đề, gói đề xuất và các chỉ số sẽ cải thiện (thời gian khởi động, dung lượng trống ổ C, số mục khởi động...). Khách đồng ý mới làm.
+1. **Khám miễn phí, báo giá trước.** Báo cáo khám ghi rõ vấn đề, gói đề xuất và các chỉ số sẽ cải thiện (dung lượng trống ổ C, số phần mềm tự chạy, số mục rác của phần mềm đã gỡ). Không cam kết thời gian khởi động vì báo cáo không đo chỉ số này. Khách đồng ý mới làm.
 2. **Làm xong mới thanh toán.** Khách xem báo cáo sau, hài lòng mới chuyển khoản. Không xử lý được thì 0đ.
 3. **Bảo hành 7 ngày.** Vấn đề đã xử lý quay lại thì xử lý lại miễn phí.
 4. **Hoàn tiền 100% trong 7 ngày** nếu đã xử lý lại mà các chỉ số ghi trong báo cáo khám vẫn không đạt.
@@ -117,7 +117,7 @@ Vì sao không quá thiệt: tiền chỉ nhận khi khách đã hài lòng nên
 12. **Nút liên hệ nổi** (Zalo + Gọi) ở góc màn hình trên mọi trang.
 
 Vận hành:
-- Giờ làm việc: 8:00 – 22:00. Ngoài giờ: hẹn trước ít nhất 1 ngày.
+- Giờ làm việc: 8:00 – 22:00, mọi ngày trong tuần kể cả thứ Bảy, Chủ nhật. Ngoài giờ: hẹn trước ít nhất 1 ngày.
 - Thanh toán: chuyển khoản ngân hàng hoặc ví điện tử, sau khi làm xong. Không đưa mã QR lên trang, chỉ gửi qua Zalo khi làm xong.
 
 ### Các trang khác
@@ -154,5 +154,5 @@ Thông tin liên hệ:
 - [x] Điều kiện hoàn tiền: mục "Thanh toán, bảo hành và hoàn tiền".
 - [x] Khảo sát giá đối thủ (lần 1): [pricing-research.md](pricing-research.md).
 - [x] Giá gói Dọn Cơ bản: giữ 149.000đ (mức 50.000đ của PCTech là giá mồi, xem khảo sát).
-- [ ] Ảnh báo cáo mẫu: chụp lúc code (che tên máy, tên người dùng, đường dẫn).
+- [x] Ảnh báo cáo mẫu: chụp lúc code (che tên máy, tên người dùng, đường dẫn).
 - [ ] Đăng ký tên miền `maygon.vn` và kiểm tra tên trên Facebook / TikTok / Zalo OA.
