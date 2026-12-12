@@ -6,6 +6,9 @@ export const brand = {
   tagline: "Khám và dọn Windows tận gốc, từ xa.",
 };
 
+// Tên miền chính thức, dùng cho sitemap, robots và đường dẫn tuyệt đối khi chia sẻ.
+export const siteUrl = "https://maygon.vn";
+
 export const contact = {
   phoneDisplay: "0963 944 370",
   phoneHref: "tel:+84963944370",
@@ -23,6 +26,43 @@ export const workingHours = {
 };
 
 export const payment = "Chuyển khoản ngân hàng hoặc ví điện tử, sau khi làm xong";
+
+// Ranh giới dịch vụ: chỉ nhận việc làm được qua mạng, không thay cửa hàng sửa máy.
+export const remoteScope = {
+  can: "Làm được từ xa khi máy còn vào được Windows và có mạng.",
+  cannot:
+    "Máy không lên, màn hình xanh liên tục hoặc hỏng phần cứng (pin, quạt, màn hình, bàn phím): bạn nên mang ra cửa hàng sửa máy.",
+};
+
+// Cam kết: dùng ở khối Cam kết trên trang chủ và trang Chính sách.
+export const promises = [
+  {
+    title: "Khám miễn phí, báo giá trước",
+    body: "Báo cáo khám ghi rõ các chỉ số sẽ cải thiện: thời gian khởi động, dung lượng trống ổ C, số phần mềm tự chạy.",
+  },
+  {
+    title: "Xong việc mới thanh toán",
+    body: "Bạn xem báo cáo sau, hài lòng mới chuyển khoản. Không xử lý được thì không mất tiền.",
+  },
+  {
+    title: "Bảo hành 7 ngày",
+    body: "Vấn đề đã xử lý quay lại trong 7 ngày thì xử lý lại miễn phí.",
+  },
+  {
+    title: "Hoàn tiền 100%",
+    body: "Nếu đã xử lý lại mà các chỉ số ghi trong báo cáo khám vẫn không đạt.",
+  },
+];
+
+export const safety = [
+  "Sao lưu trước khi sửa, khôi phục được",
+  "Bạn ngồi xem toàn bộ, ngắt kết nối bất cứ lúc nào",
+  "Không động vào file cá nhân của bạn",
+  "Chỉ dùng phần mềm hợp pháp, không crack",
+];
+
+export const guaranteeExclusions =
+  "Bảo hành và hoàn tiền không áp dụng cho: lỗi hoặc giới hạn phần cứng (đã báo khi khám, khi đó không nhận gói dọn), vấn đề do cài phần mềm mới, phần mềm crack hoặc nhiễm virus sau khi làm xong, hạng mục ngoài báo giá, phí di chuyển khi làm tận nơi.";
 
 // Ưu đãi ra mắt cho mọi gói trả phí. Hết ưu đãi: đặt percent = 0.
 export const launchPromo = {
@@ -146,7 +186,7 @@ export const singleJobs = {
     },
   ],
   notIncluded:
-    "Không nhận cài hoặc kích hoạt phần mềm lậu. Lỗi phức tạp được báo giá riêng sau khi xem, không xử lý được thì không mất tiền. Lỗi phần cứng cần khám tận nơi.",
+    "Không nhận cài hoặc kích hoạt phần mềm lậu. Lỗi phức tạp được báo giá riêng sau khi xem, không xử lý được thì không mất tiền. Lỗi phần cứng không nhận, nên mang ra cửa hàng sửa máy.",
 };
 
 export function discountPercent(pkg: ServicePackage): number {
