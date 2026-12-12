@@ -10,7 +10,7 @@ const principles = [
 
 export function Owner() {
   return (
-    <section id="nguoi-lam" className="scroll-mt-16 border-y border-slate-200 bg-slate-50">
+    <section id="nguoi-lam" className="border-y border-slate-200 bg-slate-50">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-[2fr_3fr] md:py-24">
         <Image
           src={ownerPhoto}
@@ -20,7 +20,7 @@ export function Owner() {
           className="reveal mx-auto w-full max-w-sm rounded-2xl shadow-md"
         />
         <div>
-          <p className="reveal text-sm font-semibold text-emerald-700">Người trực tiếp làm</p>
+          <p className="reveal text-sm font-semibold text-brand-700">Người trực tiếp làm</p>
           <h2 className="reveal mt-2 text-3xl font-bold tracking-tight">Xin chào, mình là {owner.name}</h2>
           <p className="reveal mt-4 text-slate-600">
             Mình là {owner.role.toLowerCase()} và là người trực tiếp làm từng máy của {brand.name}. Các app tối ưu trên

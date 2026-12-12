@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "Tôi cần chuẩn bị gì?",
-    a: "Máy có Internet, đăng nhập bằng tài khoản Windows có quyền quản trị. Cài UltraViewer hoặc AnyDesk, hoặc dùng Quick Assist có sẵn trên Windows. Laptop thì cắm sạc.",
+    a: "Máy có Internet, đăng nhập bằng tài khoản Windows có quyền quản trị. Cài UltraViewer (xem trang Hướng dẫn kết nối ở cuối trang). Laptop thì cắm sạc.",
   },
   {
     q: "Thanh toán thế nào?",
@@ -35,7 +35,7 @@ const faqs = [
 
 export function Faq() {
   return (
-    <section id="hoi-dap" className="scroll-mt-16 border-y border-slate-200 bg-slate-50">
+    <section id="hoi-dap" className="border-y border-slate-200 bg-slate-50">
       <div className="mx-auto max-w-3xl px-5 py-16 md:py-24">
         <h2 className="reveal text-3xl font-bold tracking-tight">Hỏi đáp</h2>
         <div className="reveal mt-8 divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">

@@ -3,7 +3,7 @@ import { ZaloLink } from "@/components/contact";
 
 export function SingleJobs() {
   return (
-    <section id="xu-ly-le" className="scroll-mt-16 border-y border-slate-200 bg-slate-50">
+    <section id="xu-ly-le" className="border-y border-slate-200 bg-slate-50">
       <div className="mx-auto max-w-6xl px-5 py-16 md:py-24">
         <h2 className="reveal text-3xl font-bold tracking-tight">Chỉ cần xử lý một việc?</h2>
         <p className="reveal mt-4 max-w-2xl text-slate-600">
@@ -32,7 +32,7 @@ export function SingleJobs() {
               <ul className="mt-4 space-y-2 text-sm">
                 {group.examples.map((example) => (
                   <li key={example} className="flex gap-2">
-                    <span aria-hidden="true" className="font-bold text-emerald-600">
+                    <span aria-hidden="true" className="font-bold text-brand-500">
                       ✓
                     </span>
                     <span className="text-slate-700">{example}</span>

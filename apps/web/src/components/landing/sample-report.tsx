@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import sampleReport from "@/assets/sample-report.png";
 
 const points = [
@@ -10,7 +11,7 @@ const points = [
 
 export function SampleReport() {
   return (
-    <section id="bao-cao" className="mx-auto max-w-6xl scroll-mt-16 px-5 py-16 md:py-24">
+    <section id="bao-cao" className="mx-auto max-w-6xl px-5 py-16 md:py-24">
       <h2 className="reveal max-w-2xl text-3xl font-bold tracking-tight">Bạn nhận được báo cáo, không chỉ một câu “xong rồi”</h2>
       <p className="reveal mt-4 max-w-2xl text-slate-600">
         Báo cáo thật từ một lần khám (đã che thông tin máy). Mỗi khách đều nhận báo cáo như thế này trước khi làm và
@@ -27,12 +28,17 @@ export function SampleReport() {
         <ul className="reveal space-y-5">
           {points.map((point) => (
             <li key={point} className="flex gap-3">
-              <span aria-hidden="true" className="font-bold text-emerald-600">
+              <span aria-hidden="true" className="font-bold text-brand-500">
                 ✓
               </span>
               <span className="text-slate-700">{point}</span>
             </li>
           ))}
+          <li>
+            <Link href="/bao-cao-mau" className="font-semibold text-brand-700 hover:underline">
+              Xem giải thích từng phần của báo cáo <span aria-hidden="true">→</span>
+            </Link>
+          </li>
         </ul>
       </div>
     </section>

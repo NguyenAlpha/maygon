@@ -19,13 +19,13 @@ const steps = [
 
 export function Process() {
   return (
-    <section id="quy-trinh" className="scroll-mt-16 border-y border-slate-200 bg-slate-50">
+    <section id="quy-trinh" className="border-y border-slate-200 bg-slate-50">
       <div className="mx-auto max-w-6xl px-5 py-16 md:py-24">
         <h2 className="reveal text-3xl font-bold tracking-tight">Làm việc như một buổi khám bệnh</h2>
         <ol className="mt-10 grid gap-6 md:grid-cols-4">
           {steps.map((step, i) => (
             <li key={step.title} className="reveal rounded-xl border border-slate-200 bg-white p-6 transition hover:shadow-md">
-              <span className="text-sm font-semibold text-emerald-700">Bước {i + 1}</span>
+              <span className="text-sm font-semibold text-brand-700">Bước {i + 1}</span>
               <h3 className="mt-2 text-lg font-semibold">{step.title}</h3>
               <p className="mt-2 text-slate-600">{step.body}</p>
             </li>

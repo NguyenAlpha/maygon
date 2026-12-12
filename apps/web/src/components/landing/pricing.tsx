@@ -30,7 +30,7 @@ function Features({ items }: { items: string[] }) {
     <ul className="space-y-2 text-sm">
       {items.map((item) => (
         <li key={item} className="flex gap-2">
-          <span aria-hidden="true" className="font-bold text-emerald-600">
+          <span aria-hidden="true" className="font-bold text-brand-500">
             ✓
           </span>
           <span className="text-slate-700">{item}</span>
@@ -42,7 +42,7 @@ function Features({ items }: { items: string[] }) {
 
 export function Pricing() {
   return (
-    <section id="bang-gia" className="scroll-mt-16">
+    <section id="bang-gia">
       <div className="mx-auto max-w-6xl px-5 py-16 md:py-24">
         <h2 className="reveal text-3xl font-bold tracking-tight">Bảng giá trọn gói</h2>
         <p className="reveal mt-4 max-w-2xl text-slate-600">
@@ -61,7 +61,7 @@ export function Pricing() {
               key={pkg.id}
               className={`reveal flex flex-col gap-5 rounded-xl bg-white p-6 transition ${
                 pkg.recommended
-                  ? "border-2 border-emerald-600 shadow-md hover:shadow-xl"
+                  ? "border-2 border-brand-500 shadow-md hover:shadow-xl"
                   : "border border-slate-200 hover:shadow-md"
               }`}
             >
@@ -69,7 +69,7 @@ export function Pricing() {
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-xl font-semibold">{pkg.name}</h3>
                   {pkg.recommended && (
-                    <span className="rounded-full bg-emerald-600 px-3 py-1 text-xs font-semibold text-white">
+                    <span className="rounded-full bg-brand-500 px-3 py-1 text-xs font-semibold text-slate-900">
                       Khuyên dùng
                     </span>
                   )}
