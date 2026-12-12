@@ -21,7 +21,7 @@ export const owner = {
 };
 
 export const workingHours = {
-  regular: "8:00 – 22:00",
+  regular: "8:00 – 22:00, cả thứ Bảy, Chủ nhật",
   outside: "Ngoài giờ: hẹn trước ít nhất 1 ngày",
 };
 
@@ -38,7 +38,7 @@ export const remoteScope = {
 export const promises = [
   {
     title: "Khám miễn phí, báo giá trước",
-    body: "Báo cáo khám ghi rõ các chỉ số sẽ cải thiện: thời gian khởi động, dung lượng trống ổ C, số phần mềm tự chạy.",
+    body: "Báo cáo khám ghi rõ các chỉ số sẽ cải thiện: dung lượng trống ổ C, số phần mềm tự chạy, số mục rác của phần mềm đã gỡ.",
   },
   {
     title: "Xong việc mới thanh toán",
