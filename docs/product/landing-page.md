@@ -7,8 +7,13 @@ Trạng thái: bản nháp, chưa code. Các mục "Cần chốt" ở cuối ph�
 - Tên: **Máy Gọn** (tên miền dự kiến: `maygon.vn`)
 - Khẩu hiệu: **Khám và dọn Windows tận gốc, từ xa.**
 - Repo và thư mục code vẫn giữ tên `winboost`.
-- Logo: monogram MG lồng ghép (nét phải của M là cạnh trái của G; M cao hơn G là chủ ý thiết kế), làm bằng Claude Design, phương án "03 · Lồng ghép". Màu nền sáng: M `#0f172a`, G và chữ "Gọn" `#059669`. Nền tối: M và chữ "Máy" trắng, G và "Gọn" `#34d399`. Component: `apps/web/src/components/logo.tsx`; favicon `src/app/icon.svg` (tự đổi màu theo chế độ sáng / tối), `favicon.ico` và `apple-icon.png` trên nền trắng.
+- Logo: monogram MG lồng ghép (nét phải của M là cạnh trái của G; M cao hơn G là chủ ý thiết kế), làm bằng Claude Design, phương án "03 · Lồng ghép". Màu nền sáng: M `#0f172a`, G và chữ "Gọn" `#0fc259`. Nền tối: M và chữ "Máy" trắng, G và "Gọn" `#0fc259`. Component: `apps/web/src/components/logo.tsx`; favicon `src/app/icon.svg` (tự đổi màu theo chế độ sáng / tối), `favicon.ico` và `apple-icon.png` trên nền trắng.
 - Theme: giữ theme sáng (nền trắng / xám nhạt, chữ xanh đen, điểm nhấn xanh lá), khớp bộ màu của logo.
+- Màu thương hiệu (khai báo trong `apps/web/src/app/globals.css`, dùng qua lớp `brand-*` của Tailwind):
+  - `brand-500` `#0fc259` = rgb(15, 194, 89): màu chủ đạo cho nút, logo, viền, dấu ✓. Chữ trắng trên màu này chỉ đạt 2,4:1 nên **nút dùng chữ `slate-900`** (7,5:1).
+  - `brand-600` `#0daa4e`: nền nút khi rê chuột.
+  - `brand-700` `#08853c`: chữ và link trên nền trắng (4,75:1).
+  - Nút Zalo nổi giữ màu xanh dương của Zalo để khách nhận ra ngay.
 
 ## 2. Định vị
 
@@ -29,6 +34,8 @@ Phần dọn chung dùng công cụ có sẵn (optimizerDuck, FluentCleaner, Rev
 - Chủ yếu **từ xa** (UltraViewer / AnyDesk / Quick Assist). **Tận nơi** chỉ trong khu vực gần.
 - Đối tượng giai đoạn đầu: **người dùng phổ thông** (trang chủ hướng tới nhóm này) và **lập trình viên** (một gói và một mục riêng).
 - Sau này: sinh viên, doanh nghiệp nhỏ, trường học (chưa đưa lên web).
+- **Ranh giới:** chỉ nhận việc làm được qua mạng, khi máy còn vào được Windows và có mạng. Máy không lên, màn hình xanh liên tục, hỏng phần cứng thì không nhận, khuyên khách mang ra cửa hàng. Máy Gọn không thay cửa hàng sửa máy.
+- **Bán theo triệu chứng:** khách không tự tìm "tối ưu Windows", họ tìm vấn đề đang gặp (ổ C đầy, máy chậm, lỗi Office/OneDrive, máy lập trình đầy rác, máy mới cần cài đặt). Trang dẫn từ triệu chứng tới gói hoặc mục xử lý lẻ.
 
 ## 4. Gói dịch vụ và giá
 
@@ -74,7 +81,7 @@ Dịch vụ phụ cho khách cần làm một việc cụ thể. Đặt sau bả
   - Sửa lỗi phần mềm, Windows: phần mềm không mở / tự tắt, lỗi cập nhật, âm thanh, hiển thị, bàn phím.
   - Cài phần mềm: tối đa 5 phần mềm mỗi lần là một việc; chỉ phần mềm miễn phí hoặc khách đã có bản quyền.
   - Cấu hình: máy in / scan, email, tài khoản Microsoft, OneDrive, sao lưu dữ liệu / Zalo, gõ tiếng Việt.
-- Không nhận: cài hoặc kích hoạt phần mềm lậu. Lỗi phức tạp báo giá riêng sau khi xem, không xử lý được thì 0đ. Lỗi phần cứng cần khám tận nơi.
+- Không nhận: cài hoặc kích hoạt phần mềm lậu. Lỗi phức tạp báo giá riêng sau khi xem, không xử lý được thì 0đ. Lỗi phần cứng không nhận, khuyên mang ra cửa hàng sửa máy.
 - Mức 99.000đ nằm giữa giá mồi 50.000đ (PCTech) và "từ 250.000đ" (Alo Sửa Máy Tính); là giả định, chỉnh theo khách thật.
 
 ### Thanh toán, bảo hành và hoàn tiền
@@ -97,20 +104,33 @@ Vì sao không quá thiệt: tiền chỉ nhận khi khách đã hài lòng nên
 ## 5. Bố cục trang
 
 1. **Hero**: vấn đề ("Máy chậm không phải vì thiếu app dọn dẹp") + khẩu hiệu + nút Zalo / Gọi ngay / "Khám máy miễn phí".
-2. **Vấn đề**: app tối ưu chỉ làm bề mặt; liệt kê những gì chúng bỏ sót (dấu vết app đã gỡ, khởi động mồ côi, cache dev tool...).
-3. **Quy trình 4 bước**: Khám → Báo cáo → Xử lý → Báo cáo sau.
-4. **Báo cáo mẫu**: ảnh chụp báo cáo HTML thật của WinAI (`C:\WinAI\Reports`, dùng báo cáo máy của chính mình), che tên máy, tên người dùng và đường dẫn cá nhân. Đây là điểm khác biệt lớn nhất so với đối thủ (họ chỉ báo kết quả bằng lời).
-5. **Người trực tiếp làm**: ảnh thật (`apps/web/src/assets/owner.jpg`, đã cắt và xoá metadata) + giới thiệu Nhật Nguyên, lập trình viên, tự viết công cụ dọn chuyên sâu + 3 nguyên tắc (minh bạch, rõ ràng, uy tín) + giờ làm việc và cách thanh toán. Mục đích: khách sắp cho người lạ điều khiển máy từ xa, cần thấy người thật đứng sau. Nên thay bằng ảnh nhìn thẳng khi có; không dùng ảnh thẻ.
-6. **Gói dịch vụ**: bảng giá phổ thông (3 gói, gói giữa nổi bật) + thẻ riêng gói Dev + dịch vụ thêm.
-7. **Xử lý lẻ**: giá 99.000đ / 49.000đ, 3 nhóm việc ví dụ, việc không nhận.
-8. **Cam kết an toàn**: backup, không crack, khách xem trực tiếp, hoàn tiền.
-9. **FAQ**: làm từ xa có an toàn không, mất bao lâu, có mất dữ liệu không, cần chuẩn bị gì, thanh toán thế nào, có cài Office / Windows bản quyền không.
-10. **CTA cuối trang** + footer (liên hệ, giờ làm việc, khu vực làm tận nơi).
-11. **Nút liên hệ nổi** (Zalo + Gọi) ở góc màn hình trên mọi trang.
+2. **Bạn đang gặp chuyện nào**: 6 triệu chứng thường gặp, mỗi ô dẫn tới trang vấn đề `/van-de/<slug>` + câu ranh giới dịch vụ (làm được khi máy còn vào Windows và có mạng).
+3. **Vấn đề**: app tối ưu chỉ làm bề mặt; liệt kê những gì chúng bỏ sót (dấu vết app đã gỡ, khởi động mồ côi, cache dev tool...).
+4. **Quy trình 4 bước**: Khám → Báo cáo → Xử lý → Báo cáo sau.
+5. **Báo cáo mẫu**: ảnh chụp báo cáo HTML thật của WinAI (`C:\WinAI\Reports`, dùng báo cáo máy của chính mình), che tên máy, tên người dùng và đường dẫn cá nhân. Đây là điểm khác biệt lớn nhất so với đối thủ (họ chỉ báo kết quả bằng lời).
+6. **Người trực tiếp làm**: ảnh thật (`apps/web/src/assets/owner.jpg`, đã cắt và xoá metadata) + giới thiệu Nhật Nguyên, lập trình viên, tự viết công cụ dọn chuyên sâu + 3 nguyên tắc (minh bạch, rõ ràng, uy tín) + giờ làm việc và cách thanh toán. Mục đích: khách sắp cho người lạ điều khiển máy từ xa, cần thấy người thật đứng sau. Nên thay bằng ảnh nhìn thẳng khi có; không dùng ảnh thẻ.
+7. **Gói dịch vụ**: bảng giá phổ thông (3 gói, gói giữa nổi bật) + thẻ riêng gói Dev + dịch vụ thêm.
+8. **Xử lý lẻ**: giá 99.000đ / 49.000đ, 3 nhóm việc ví dụ, việc không nhận.
+9. **Cam kết an toàn**: backup, không crack, khách xem trực tiếp, hoàn tiền.
+10. **FAQ**: làm từ xa có an toàn không, mất bao lâu, có mất dữ liệu không, cần chuẩn bị gì, thanh toán thế nào, có cài Office / Windows bản quyền không.
+11. **CTA cuối trang** + footer (liên hệ, giờ làm việc, khu vực làm tận nơi).
+12. **Nút liên hệ nổi** (Zalo + Gọi) ở góc màn hình trên mọi trang.
 
 Vận hành:
 - Giờ làm việc: 8:00 – 22:00. Ngoài giờ: hẹn trước ít nhất 1 ngày.
 - Thanh toán: chuyển khoản ngân hàng hoặc ví điện tử, sau khi làm xong. Không đưa mã QR lên trang, chỉ gửi qua Zalo khi làm xong.
+
+### Các trang khác
+
+| Đường dẫn | Nội dung |
+|---|---|
+| `/van-de` | Lưới 6 vấn đề thường gặp + ranh giới dịch vụ |
+| `/van-de/<slug>` | Mỗi vấn đề: dấu hiệu, nguyên nhân, cách tự làm an toàn, đừng làm, khi nào nên nhờ, gói và giá, vấn đề khác. Phần "tự làm" là hướng dẫn thật: giúp lên Google và tạo niềm tin |
+| `/huong-dan-ket-noi` | Chuẩn bị, 5 bước kết nối UltraViewer (tải tại `https://www.ultraviewer.net/vi/download.html`), quyền của khách, cảnh báo lừa đảo. Gửi link này cho khách thay vì giải thích qua Zalo |
+| `/chinh-sach` | Phạm vi, báo giá và thanh toán, bảo hành và hoàn tiền, an toàn khi làm từ xa, dữ liệu cá nhân (Nghị định 13/2023), liên hệ |
+| `/bao-cao-mau` | Ảnh báo cáo mẫu + giải thích từng phần |
+
+Thanh điều hướng: Vấn đề · Báo cáo mẫu · Bảng giá · Cam kết · Hỏi đáp ("Xử lý lẻ" nằm ngay dưới Bảng giá nên không cần mục riêng). Mục chưa có trang riêng trỏ về khối trên trang chủ (`/#bang-gia`). Mục của trang đang xem được tô màu. Máy tính: rê chuột (hoặc Tab) vào "Vấn đề" hiện danh sách 6 vấn đề. Màn hình nhỏ (dưới 1024px): header một hàng, các mục nằm trong nút ☰.
 
 ## 6. Dữ liệu nội dung
 
