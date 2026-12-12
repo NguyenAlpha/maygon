@@ -21,9 +21,9 @@ const sizes = {
 };
 
 const tones = {
-  // Xanh lá thương hiệu, đậm hơn logo (#059669) một bậc để chữ trắng đủ tương phản (5.5:1).
-  brand: "bg-emerald-700 hover:bg-emerald-800 focus-visible:outline-emerald-700",
-  dark: "bg-slate-900 hover:bg-slate-700 focus-visible:outline-slate-900",
+  // Xanh lá thương hiệu sáng: chữ slate-900 cho đủ tương phản (7.5:1), chữ trắng chỉ 2.4:1.
+  brand: "bg-brand-500 text-slate-900 hover:bg-brand-600 focus-visible:outline-brand-700",
+  dark: "bg-slate-900 text-white hover:bg-slate-700 focus-visible:outline-slate-900",
 };
 
 // className chỉ dùng cho bố cục (vd mt-auto); màu và kích thước đổi qua tone / size để không xung đột class.
@@ -43,7 +43,7 @@ export function ZaloLink({
       href={contact.zaloHref}
       target="_blank"
       rel="noopener noreferrer"
-      className={`${base} ${sizes[size]} text-white ${tones[tone]} ${className}`}
+      className={`${base} ${sizes[size]} ${tones[tone]} ${className}`}
     >
       {children}
     </a>
@@ -65,7 +65,17 @@ export function CallLink() {
 // Nút liên hệ nổi ở góc phải, hiện trên mọi màn hình.
 export function FloatingContact() {
   return (
-    <div className="fixed right-4 bottom-4 z-50 flex flex-col gap-3">
+    <div className="fixed right-4 bottom-4 z-50 flex flex-col items-center gap-3">
+      {/* Quay lại đầu trang. Ẩn khi đang ở đầu trang (xem .back-to-top trong globals.css). */}
+      <a
+        href="#"
+        aria-label="Quay lại đầu trang"
+        className="back-to-top grid size-10 place-items-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-md transition hover:bg-slate-100 active:scale-95"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="size-5">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" />
+        </svg>
+      </a>
       <a
         href={contact.zaloHref}
         target="_blank"
@@ -83,7 +93,7 @@ export function FloatingContact() {
       <a
         href={contact.phoneHref}
         aria-label={`Gọi ${contact.phoneDisplay}`}
-        className="grid size-14 place-items-center rounded-full bg-emerald-600 text-white shadow-lg transition hover:bg-emerald-700 active:scale-95"
+        className="grid size-14 place-items-center rounded-full bg-brand-500 text-slate-900 shadow-lg transition hover:bg-brand-600 active:scale-95"
       >
         <PhoneIcon className="size-6" />
       </a>

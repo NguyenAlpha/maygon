@@ -4,6 +4,15 @@
   --font-sans: var(--font-be-vietnam-pro);
 }
 
+/* Xanh lá thương hiệu, gốc là brand-500 = rgb(15, 194, 89).
+   brand-500 sáng: chữ trắng trên nền này chỉ 2.4:1 nên nút dùng chữ slate-900 (7.5:1).
+   brand-700 dùng cho chữ, link trên nền trắng (4.75:1). */
+@theme {
+  --color-brand-500: #0fc259;
+  --color-brand-600: #0daa4e;
+  --color-brand-700: #08853c;
+}
+
 /* Dùng với motion-safe: (tôn trọng cài đặt "giảm chuyển động" của hệ điều hành). */
 @theme {
   --animate-enter: enter 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
@@ -32,6 +41,27 @@
 body {
   background: #ffffff;
   color: var(--color-slate-900);
+}
+
+/* Nút quay lại đầu trang: ẩn ở đầu trang, hiện dần trong 300px cuộn đầu tiên. Không cần JavaScript.
+   Trình duyệt chưa hỗ trợ animation-timeline (Firefox) thì nút luôn hiện. */
+@supports (animation-timeline: scroll()) {
+  .back-to-top {
+    animation: back-to-top-show linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 300px;
+  }
+
+  @keyframes back-to-top-show {
+    from {
+      opacity: 0;
+      visibility: hidden;
+    }
+    to {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

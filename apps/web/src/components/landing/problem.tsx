@@ -31,12 +31,12 @@ export function Problem() {
             ))}
           </ul>
         </div>
-        <div className="reveal rounded-xl border-2 border-emerald-600 p-6 transition hover:shadow-md">
-          <h3 className="font-semibold text-emerald-700">Máy Gọn làm thêm</h3>
+        <div className="reveal rounded-xl border-2 border-brand-500 p-6 transition hover:shadow-md">
+          <h3 className="font-semibold text-brand-700">Máy Gọn làm thêm</h3>
           <ul className="mt-4 space-y-3">
             {deep.map((item) => (
               <li key={item} className="flex gap-3">
-                <span aria-hidden="true" className="font-bold text-emerald-600">
+                <span aria-hidden="true" className="font-bold text-brand-500">
                   ✓
                 </span>
                 {item}
