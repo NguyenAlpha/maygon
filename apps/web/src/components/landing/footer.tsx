@@ -5,14 +5,16 @@ import { Logo } from "@/components/logo";
 
 export function FinalCta() {
   return (
-    <section className="mx-auto max-w-6xl px-5 py-16 text-center md:py-24">
-      <h2 className="reveal text-3xl font-bold tracking-tight">Máy bạn đang có vấn đề gì?</h2>
-      <p className="reveal mx-auto mt-4 max-w-xl text-slate-600">
-        Nhắn Zalo để được khám máy miễn phí. Bạn nhận báo cáo trước, quyết định sau.
-      </p>
-      <div className="reveal mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-        <ZaloLink>Khám máy miễn phí qua Zalo</ZaloLink>
-        <CallLink />
+    <section className="mx-auto max-w-6xl px-5 py-16 md:py-24">
+      <div className="reveal rounded-3xl bg-brand-500 px-6 py-12 text-center text-slate-900 md:py-16">
+        <h2 className="text-3xl font-bold tracking-tight md:text-4xl">Máy bạn đang có vấn đề gì?</h2>
+        <p className="mx-auto mt-4 max-w-xl text-slate-800">
+          Nhắn Zalo để được khám máy miễn phí. Bạn nhận báo cáo trước, quyết định sau.
+        </p>
+        <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+          <ZaloLink tone="dark">Khám máy miễn phí qua Zalo</ZaloLink>
+          <CallLink />
+        </div>
       </div>
     </section>
   );

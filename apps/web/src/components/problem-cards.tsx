@@ -9,7 +9,7 @@ export function ProblemCards() {
         <Link
           key={problem.slug}
           href={`/van-de/${problem.slug}`}
-          className="reveal group flex flex-col rounded-xl border border-slate-200 bg-white p-6 transition hover:shadow-md"
+          className="reveal group flex flex-col rounded-xl border border-slate-200 bg-white p-6 transition hover:border-brand-500 hover:shadow-md"
         >
           <h3 className="font-semibold">{problem.card.title}</h3>
           <p className="mt-2 flex-1 text-sm text-slate-600">{problem.card.body}</p>
